@@ -4,14 +4,10 @@ A student project management and preparation system for the Faculty of Engineeri
 
 ## Links
 
-| | |
-|---|---|
-| Staging | TBD (Sprint 0) |
-| Production | TBD (Release 1) |
-| Product backlog | [Project board]() |
-| Issues | [GitHub Issues]() |
+
+| Product backlog | [Project board](https://github.com/orgs/TeamMeow-StudentEProject/projects/1) |
 | Notion | [Notion](https://app.notion.com/p/Student-E-Project-6a000c857e46825fb07f81010a1c7f05) |
-| Docs | [/docs](./docs) (PRD, proposal) |
+| Docs | [docs](https://github.com/TeamMeow-StudentEProject/Student_E_Project/tree/main/doc) (PRD, proposal) |
 
 ## Team
 
