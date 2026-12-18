@@ -68,7 +68,7 @@ A student project management and preparation system for the Faculty of Engineeri
 
 ## How we work
 
-1. เลือก Issue จาก [Project board](https://github.com/orgs/GroupRaek/projects) แล้วสร้าง branch จาก `main`
+1. เลือก Issue จาก [Project board](https://github.com/orgs/TeamMeow-StudentEProject/projects/1) แล้วสร้าง branch จาก `main`
 2. เปิด Pull Request และกรอก checklist ให้ครบ
 3. CI ต้องผ่าน และต้องมีเพื่อนในทีม approve อย่างน้อย 1 คน
 4. Merge เข้า `main` แล้ว deploy ไป staging (เริ่มตั้งแต่ Sprint 0)
