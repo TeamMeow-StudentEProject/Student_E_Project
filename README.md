@@ -7,7 +7,7 @@ A student project management and preparation system for the Faculty of Engineeri
 | About | Links|
 |---|---|
 | Product backlog | [Project board](https://github.com/orgs/TeamMeow-StudentEProject/projects/1) |
-| Notion | [Notion](https://app.notion.com/p/Student-E-Project-6a000c857e46825fb07f81010a1c7f05) |
+| Notion | [Notion](https://heady-vulcanodon-6b0.notion.site/Student-E-Project-6a000c857e46825fb07f81010a1c7f05?pvs=143) |
 | Docs | [docs](https://github.com/TeamMeow-StudentEProject/Student_E_Project/tree/main/doc) (PRD, proposal) |
 
 ## Team
